@@ -14,7 +14,7 @@
 <header class="header">
   <a class="logo" href="#"><span class="tiger">Y</span><span>YOUCOM<span class="orange"> STORE</span></span></a>
   <nav><a href="#catalog">Каталог</a><a href="#delivery">Доставка</a><a href="#track">Мой заказ</a></nav>
-  <div class="head-actions"><button class="icon-btn" id="cartOpen">Корзина <b id="cartCount">0</b></button><button class="admin-link" id="adminOpen">Администратор ↗</button></div>
+  <div class="head-actions"><button class="icon-btn favorite-head" id="favoritesOpen">♡ Избранное <b id="favoriteCount">0</b></button><button class="icon-btn" id="cartOpen">Корзина <b id="cartCount">0</b></button><button class="admin-link" id="adminOpen">Администратор ↗</button></div>
 </header>
 <main>
 <section class="hero wrap">
@@ -31,6 +31,7 @@
  <div class="category-row" id="categoryRow"><button class="chip active" data-category="Все">Все товары</button><button class="chip" data-category="Одежда">Одежда</button><button class="chip" data-category="Аксессуары">Аксессуары</button><button class="chip" data-category="Другое">Другое</button></div>
  <div class="products" id="products"></div>
  <div class="empty hidden" id="emptyProducts">Пока товаров нет. Администратор сможет добавить их через панель управления.</div>
+ <div class="favorites-drawer hidden" id="favoritesDrawer"><div class="favorites-heading"><div><label>ВАШ СПИСОК</label><h3>Избранное <span>♥</span></h3></div><button class="close-favorites" id="favoritesClose">Закрыть ×</button></div><div class="products" id="favoriteProducts"></div><div class="empty hidden" id="emptyFavorites">Здесь пока пусто. Нажми на сердечко у понравившегося товара.</div></div>
 </section>
 <section class="section wrap delivery" id="delivery">
  <div><label>02 / ДОСТАВКА И ОПЛАТА</label><h2>Заказ — без<br><span>лишних шагов.</span></h2><p>При оформлении укажи номер телефона, город и удобный пункт выдачи Ozon. После отправки заказ появится в панели магазина.</p></div>

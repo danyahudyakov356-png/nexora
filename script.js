@@ -6,7 +6,7 @@ const seed=[
 {id:'p2',title:'Аксессуар YOUCOM',category:'Аксессуары',price:299,description:'Фирменный аксессуар. Подробности можно уточнить у магазина.',image:''},
 {id:'p3',title:'Подарочный набор',category:'Другое',price:499,description:'Небольшой набор в стиле YOUCOM.',image:''}
 ];
-let db=load(),cart=[],category='Все',lastOrder='';
+let db=load(),cart=[],favorites=JSON.parse(localStorage.getItem('youcom_favorites_v1')||'[]'),category='Все',lastOrder='';
 function load(){try{return JSON.parse(localStorage.getItem(KEY))||{products:seed,orders:[]}}catch{return{products:seed,orders:[]}}}
 function save(){localStorage.setItem(KEY,JSON.stringify(db))}
 function money(n){return Number(n).toLocaleString('ru-RU')+' ₽'}
@@ -18,11 +18,29 @@ function renderProducts(){
  let q=$('#searchInput').value.toLowerCase(),sort=$('#sortSelect').value;
  let list=db.products.filter(p=>(category==='Все'||p.category===category)&&(`${p.title} ${p.description}`.toLowerCase().includes(q)));
  if(sort==='cheap')list.sort((a,b)=>a.price-b.price);if(sort==='expensive')list.sort((a,b)=>b.price-a.price);
- $('#products').innerHTML=list.map(p=>`<article class="product"><div class="product-image">${p.image?`<img src="${esc(p.image)}" alt="${esc(p.title)}" onerror="this.remove()">`:`<div class="product-placeholder">YOUCOM</div>`}</div><div class="product-info"><span class="product-cat">${esc(p.category)}</span><h3>${esc(p.title)}</h3><p>${esc(p.description||'')}</p><div class="product-bottom"><b class="price">${money(p.price)}</b><button class="add-btn" data-add="${p.id}">В корзину +</button></div></div></article>`).join('');
+ $('#products').innerHTML=list.map(p=>`<article class="product"><button class="favorite-btn ${favorites.includes(p.id)?'is-favorite':''}" data-favorite="${p.id}" aria-label="Добавить в избранное">${favorites.includes(p.id)?'♥':'♡'}</button><div class="product-image">${p.image?`<img src="${esc(p.image)}" alt="${esc(p.title)}" onerror="this.remove()">`:`<div class="product-placeholder">YOUCOM</div>`}</div><div class="product-info"><span class="product-cat">${esc(p.category)}</span><h3>${esc(p.title)}</h3><p>${esc(p.description||'')}</p><div class="product-bottom"><b class="price">${money(p.price)}</b><button class="add-btn" data-add="${p.id}">В корзину +</button></div></div></article>`).join('');
  $('#emptyProducts').classList.toggle('hidden',list.length>0);
  $$('[data-add]').forEach(b=>b.onclick=()=>{let p=db.products.find(x=>x.id===b.dataset.add);cart.push(p.id);renderCart();b.textContent='Добавлено ✓';setTimeout(()=>b.textContent='В корзину +',900)});
+ $$('[data-favorite]').forEach(b=>b.onclick=()=>toggleFavorite(b.dataset.favorite));
 }
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function toggleFavorite(id){
+ favorites=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];
+ localStorage.setItem('youcom_favorites_v1',JSON.stringify(favorites));
+ renderProducts();renderFavorites();
+}
+function renderFavorites(){
+ favorites=favorites.filter(id=>db.products.some(p=>p.id===id));
+ localStorage.setItem('youcom_favorites_v1',JSON.stringify(favorites));
+ $('#favoriteCount').textContent=favorites.length;
+ let list=favorites.map(id=>db.products.find(p=>p.id===id)).filter(Boolean);
+ $('#favoriteProducts').innerHTML=list.map(p=>`<article class="product"><button class="favorite-btn is-favorite" data-unfavorite="${p.id}" aria-label="Убрать из избранного">♥</button><div class="product-image">${p.image?`<img src="${esc(p.image)}" alt="${esc(p.title)}" onerror="this.remove()">`:`<div class="product-placeholder">YOUCOM</div>`}</div><div class="product-info"><span class="product-cat">${esc(p.category)}</span><h3>${esc(p.title)}</h3><p>${esc(p.description||'')}</p><div class="product-bottom"><b class="price">${money(p.price)}</b><button class="add-btn" data-fav-add="${p.id}">В корзину +</button></div></div></article>`).join('');
+ $('#emptyFavorites').classList.toggle('hidden',list.length>0);
+ $$('[data-unfavorite]').forEach(b=>b.onclick=()=>toggleFavorite(b.dataset.unfavorite));
+ $$('[data-fav-add]').forEach(b=>b.onclick=()=>{cart.push(b.dataset.favAdd);renderCart();b.textContent='Добавлено ✓';});
+}
+$('#favoritesOpen').onclick=()=>{$('#favoritesDrawer').classList.remove('hidden');renderFavorites();$('#favoritesDrawer').scrollIntoView({behavior:'smooth',block:'center'});};
+$('#favoritesClose').onclick=()=>$('#favoritesDrawer').classList.add('hidden');
 function renderCart(){
  $('#cartCount').textContent=cart.length;
  let counts={};cart.forEach(id=>counts[id]=(counts[id]||0)+1);
@@ -72,4 +90,4 @@ function renderAdmin(){
  $$('[data-deleteproduct]').forEach(b=>b.onclick=()=>{if(confirm('Удалить товар?')){db.products=db.products.filter(p=>p.id!==b.dataset.deleteproduct);save();renderProducts();renderAdmin()}});
 }
 $('#productForm').onsubmit=e=>{e.preventDefault();let f=new FormData(e.target),p={id:'p'+Date.now(),title:f.get('title').trim(),category:f.get('category'),price:Number(f.get('price')),description:f.get('description').trim(),image:f.get('image').trim()};db.products.unshift(p);save();e.target.reset();renderProducts();renderAdmin();alert('Товар добавлен в каталог.')};
-renderProducts();renderCart();
+renderProducts();renderCart();renderFavorites();
