@@ -1,2 +1,2 @@
 # nexora
-официальный сайт nexora
+nexora молодежь 
