@@ -1,112 +1,102 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#071329">
-  <meta name="description" content="NEXORA — международная молодёжная сеть для идей, проектов и сотрудничества.">
-  <title>NEXORA — Одна молодёжь. Один мир.</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071329">
+<meta name="description" content="NEXORA — молодёжная сеть. Главный медиа-партнёр — YOUCOM.">
+<title>NEXORA × YOUCOM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
-  <header class="topbar">
-    <a class="brand" href="#home" aria-label="NEXORA — главная"><span class="brand-mark">N</span><span>NEXORA<span class="brand-dot">.</span></span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">☰</button>
-    <nav id="mainNav">
-      <a href="#about">О нас</a><a href="#directions">Направления</a><a href="#projects">Проекты</a>
-      <a href="#collabs">Сотрудничество</a><a href="#regions">Регионы</a><a href="#join" class="nav-cta">Стать частью</a>
-    </nav>
-  </header>
+<body class="nexora-mode">
+<div class="paint-wave" id="paintWave"></div>
+<header class="topbar">
+  <a class="brand" href="#home"><span class="brand-mark">N</span>NEXORA<span class="brand-dot">.</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Меню">☰</button>
+  <nav id="mainNav">
+    <a href="#about">О нас</a><a href="#directions">Направления</a><a href="#projects">Проекты</a><a href="#collabs">Партнёрство</a>
+    <button class="sponsor-nav" id="enterYoucom">★ ГЛАВНЫЙ СПОНСОР — YOUCOM</button>
+  </nav>
+</header>
 
-  <main>
-    <section class="hero section-wrap" id="home">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="pulse"></span> МОЛОДЁЖНАЯ СЕТЬ НОВОГО ПОКОЛЕНИЯ</div>
-        <h1>Идеи становятся<br><span class="gradient-text">движением.</span></h1>
-        <p class="hero-lead">NEXORA объединяет молодых людей, команды и инициативы, чтобы создавать проекты, находить единомышленников и менять окружающий мир.</p>
-        <div class="hero-actions"><a class="button button-primary" href="#join">Присоединиться <span>↗</span></a><a class="button button-ghost" href="#about">Узнать о NEXORA</a></div>
-        <div class="hero-note"><span class="note-line"></span> Одна молодёжь. Один мир. Общая цель.</div>
-      </div>
-      <div class="hero-art" aria-label="Абстрактная графика NEXORA">
-        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
-        <div class="core"><span>N</span><small>NEXORA NETWORK</small></div>
-        <div class="float-card float-card-top"><span class="mini-icon">✦</span><div><b>Идеи</b><small>Начинаются здесь</small></div></div>
-        <div class="float-card float-card-bottom"><span class="mini-icon">◎</span><div><b>Единство</b><small>Сильнее вместе</small></div></div>
-        <div class="spark spark-one">✧</div><div class="spark spark-two">✦</div>
-      </div>
-    </section>
+<main id="nexoraSite">
+<section class="hero wrap" id="home">
+ <div><div class="eyebrow"><i></i> МОЛОДЁЖНАЯ СЕТЬ НОВОГО ПОКОЛЕНИЯ</div><h1>Идеи становятся<br><span class="gradient">движением.</span></h1>
+ <p class="lead">NEXORA объединяет молодых людей, команды и инициативы, чтобы создавать проекты, находить единомышленников и менять окружающий мир.</p>
+ <div class="actions"><a class="btn primary" href="#join">Присоединиться ↗</a><a class="btn ghost" href="#about">Узнать о NEXORA</a></div>
+ <p class="motto">Одна молодёжь. Один мир. Общая цель.</p></div>
+ <div class="hero-orbit"><div class="orbit o1"></div><div class="orbit o2"></div><div class="n-core">N<small>NEXORA NETWORK</small></div><div class="float f1">✦ ИДЕИ</div><div class="float f2">◎ ЕДИНСТВО</div></div>
+</section>
+<div class="ticker">ИДЕИ　✦　СОТРУДНИЧЕСТВО　✦　ЛИДЕРСТВО　✦　ДЕЙСТВИЕ　✦　БУДУЩЕЕ　✦　</div>
+<section class="wrap section" id="about"><div class="heading"><div><label>01 / КТО МЫ</label><h2>Больше, чем <span class="gradient">сообщество.</span></h2></div><p>NEXORA — пространство, где молодёжные идеи могут получить поддержку, структуру и шанс вырасти в инициативы.</p></div>
+<div class="cards three"><article class="panel feature"><b class="ghostN">N×</b><h3>Мы соединяем тех,<br>кто хочет создавать.</h3><p>Возраст не должен мешать предлагать идеи, учиться ответственности и работать в команде. Здесь важны уважение, открытость и желание действовать.</p></article><article class="panel"><h3>Свобода</h3><p>Возможность предлагать идеи и выбирать свой путь.</p></article><article class="panel"><h3>Равенство</h3><p>Каждый голос заслуживает уважения и внимания.</p></article><article class="panel"><h3>Единство</h3><p>Разные люди могут работать ради общей цели.</p></article></div></section>
+<section class="wrap section" id="directions"><div class="heading"><div><label>02 / НАПРАВЛЕНИЯ</label><h2>Выбери, где <span class="gradient">создавать.</span></h2></div><p>Можно развивать собственную инициативу или присоединиться к команде.</p></div><div class="cards four">
+<article class="panel"><b class="num">01</b><h3>Проекты</h3><p>От первой идеи до плана, команды и результата.</p></article><article class="panel"><b class="num">02</b><h3>Медиа</h3><p>Публикации, новости и творческие форматы.</p></article><article class="panel"><b class="num">03</b><h3>Команды</h3><p>Распределение ролей, лидерство и совместная работа.</p></article><article class="panel"><b class="num">04</b><h3>Международное общение</h3><p>Обмен опытом и сотрудничество.</p></article></div></section>
+<section class="wrap section" id="projects"><div class="heading"><div><label>03 / ПРОЕКТЫ</label><h2>От задумки — <span class="gradient">к действию.</span></h2></div><p>Каталог инициатив, который будет пополняться по мере появления проверенных и реально действующих проектов.</p></div><div class="panel wide"><div><label>ПЛОЩАДКА ОТКРЫТА ДЛЯ ИДЕЙ</label><h3>У каждой большой перемены<br>есть первая заявка.</h3><p>Предложи инициативу, расскажи, какую задачу она решает и кого хочешь объединить.</p><a class="btn primary" href="#join">Предложить проект ↗</a></div><div class="big-symbol">N</div></div></section>
+<section class="wrap section" id="collabs"><div class="heading"><div><label>04 / ПАРТНЁРСТВО</label><h2>Сильнее, когда <span class="gradient">вместе.</span></h2></div><p>Объединяй публичные каналы, молодёжные объединения, авторские проекты и команды.</p></div><div class="panel row"><div class="infinity">∞</div><div><h3>Пространство сотрудничества</h3><p>Предложи партнёрство или коллаборацию. Публикация должна проходить проверку.</p></div><a class="btn primary" href="#join">Предложить сотрудничество ↗</a></div></section>
+<section class="wrap section" id="join"><div class="join panel"><div><label>05 / ТВОЙ СЛЕДУЮЩИЙ ШАГ</label><h2>Будущее не ждут.<br><span class="gradient">Его создают.</span></h2><p>Начать можно с небольшой идеи, команды или предложения о сотрудничестве.</p></div><div><a class="btn primary" href="mailto:nexora@example.com?subject=Идея%20для%20NEXORA">Предложить идею ↗</a><p class="small">Демо-ссылка для связи. Перед запуском замени её на настоящий контакт NEXORA. Не отправляй личные документы и частные данные.</p></div></div></section>
+</main>
 
-    <section class="ticker"><div>ИДЕИ <i>✦</i> СОТРУДНИЧЕСТВО <i>✦</i> ЛИДЕРСТВО <i>✦</i> ДЕЙСТВИЕ <i>✦</i> БУДУЩЕЕ <i>✦</i> ИДЕИ <i>✦</i> СОТРУДНИЧЕСТВО <i>✦</i></div></section>
+<main id="youcomSite" class="youcom-site" aria-hidden="true">
+ <section class="you-hero wrap">
+  <div class="you-topline"><span>ГЛАВНЫЙ МЕДИА-ПАРТНЁР NEXORA</span><span class="live-dot">● YOUCOM MODE</span></div>
+  <div class="you-logo">YOU<span>COM</span><b>®</b></div>
+  <h1>Не просто канал.<br><span>Большой путь.</span></h1>
+  <p class="you-lead">История автора, который постоянно придумывает новые форматы, пробует себя в разных направлениях и хочет построить нечто гораздо большее, чем один YouTube-канал.</p>
+  <div class="actions"><a class="btn orange" href="https://youtube.com/channel/UCMtB4ZZXb4C446fem7JBsFg" target="_blank" rel="noopener">Открыть YouTube ↗</a><button class="btn darkghost" id="backNexora">Вернуться в NEXORA ↗</button></div>
+  <div class="you-hero-stamp">CREATOR<br>IDEAS / VIDEO / EXPERIMENTS</div>
+ </section>
+ <div class="you-ticker">YOUCOM　✦　СОЗДАВАТЬ　✦　ПРОБОВАТЬ　✦　ОШИБАТЬСЯ　✦　ПЕРЕДЕЛЫВАТЬ　✦　ДВИГАТЬСЯ ДАЛЬШЕ　✦</div>
 
-    <section class="section-wrap section" id="about">
-      <div class="section-heading"><div><div class="eyebrow">01 / КТО МЫ</div><h2>Больше, чем <span class="gradient-text">сообщество.</span></h2></div><p>NEXORA — пространство, где молодёжные идеи получают поддержку, структуру и возможность вырасти в реальные инициативы.</p></div>
-      <div class="about-grid">
-        <article class="about-main glass"><div class="big-number">N<span>×</span></div><h3>Мы соединяем тех,<br>кто хочет создавать.</h3><p>Мы верим, что возраст не должен мешать человеку предлагать идеи, брать ответственность и работать в команде. Здесь важны уважение, открытость и желание действовать.</p><div class="tag-row"><span>Открытость</span><span>Равенство</span><span>Единство</span></div></article>
-        <article class="value-card glass"><div class="value-icon">◈</div><h3>Свобода</h3><p>Возможность предлагать идеи и выбирать свой путь.</p></article>
-        <article class="value-card glass"><div class="value-icon">◎</div><h3>Равенство</h3><p>Каждый голос заслуживает уважения и внимания.</p></article>
-        <article class="value-card glass"><div class="value-icon">✦</div><h3>Единство</h3><p>Разные люди могут работать ради общей цели.</p></article>
-      </div>
-    </section>
+ <section class="wrap section"><div class="heading"><div><label>01 / ИСТОРИЯ</label><h2>Как всё <span class="orange-text">начиналось.</span></h2></div><p>YOUCOM — авторский медиапроект, который развивался через идеи, эксперименты, попытки и постоянный поиск собственного формата.</p></div>
+ <div class="story-grid"><article class="panel story-main"><span class="story-mark">YC</span><h3>Путь не был прямой линией.</h3><p>Сначала была сама идея вести канал и делать видео. Со временем захотелось большего: не просто выкладывать ролики, а придумывать форматы, строить узнаваемый бренд, собирать команду и запускать проекты, которые хочется пересматривать.</p><p>Постепенно YOUCOM стал восприниматься не только как название канала, но и как основа для будущей медиасистемы: шоу, эксперименты, публикации, собственные продукты и большие коллаборации.</p></article><article class="panel"><label>ПРИНЦИП</label><h3>Начинать можно маленьким.</h3><p>Размер сегодняшнего проекта не определяет потолок его будущего.</p></article><article class="panel"><label>ПОДХОД</label><h3>Пробовать новое.</h3><p>Не бояться менять формат, тестировать идеи и признавать, когда что-то не работает.</p></article></div></section>
 
-    <section class="section-wrap section" id="directions">
-      <div class="section-heading"><div><div class="eyebrow">02 / НАПРАВЛЕНИЯ</div><h2>Выбери, где <span class="gradient-text">создавать.</span></h2></div><p>У NEXORA нет единственного правильного пути. Можно развивать собственную инициативу или присоединиться к уже существующей.</p></div>
-      <div class="direction-grid">
-        <article class="direction-card"><span class="card-index">01</span><div class="direction-symbol">⌘</div><h3>Проектная деятельность</h3><p>От первой идеи до плана, команды и результата.</p><a href="#projects">Смотреть проекты ↗</a></article>
-        <article class="direction-card"><span class="card-index">02</span><div class="direction-symbol">◉</div><h3>Медиа и коммуникации</h3><p>Новости, публикации, информационные и творческие форматы.</p><a href="#collabs">Найти партнёров ↗</a></article>
-        <article class="direction-card"><span class="card-index">03</span><div class="direction-symbol">⌬</div><h3>Команды и лидерство</h3><p>Создание команд, распределение ролей и совместная работа.</p><a href="#join">Создать команду ↗</a></article>
-        <article class="direction-card"><span class="card-index">04</span><div class="direction-symbol">✧</div><h3>Международное общение</h3><p>Обмен опытом, культурные инициативы и сотрудничество.</p><a href="#collabs">Сотрудничать ↗</a></article>
-      </div>
-    </section>
+ <section class="wrap section"><div class="heading"><div><label>02 / АВТОР</label><h2>Человек за <span class="orange-text">брендом.</span></h2></div><p>Не выдуманный образ идеального предпринимателя, а автор с амбициями, интересом к медиа и большим количеством задумок.</p></div>
+ <div class="panel biography"><h3>Создатель YOUCOM</h3><p>Автору YOUCOM интересны YouTube, развлекательные форматы, большие эксперименты, технологии, дизайн, создание сайтов и объединение людей вокруг общих идей. Ему нравится не ограничиваться одной ролью: он хочет быть ведущим, участником, автором концепций и в перспективе руководителем собственной команды.</p><p>Важная часть мотивации — свобода творчества и возможность самому выбирать, что создавать. Признание аудитории тоже имеет значение, но главная амбиция — построить проект, который будет узнаваемым и сможет расти годами.</p><p>YOUCOM задуман как история развития: с первыми попытками, маленькими шагами, новыми форматами, ошибками и будущими достижениями.</p><div class="chips"><span>YouTube</span><span>Шоу</span><span>Эксперименты</span><span>Медиа</span><span>Технологии</span><span>Командная работа</span></div></div></section>
 
-    <section class="section-wrap section" id="projects">
-      <div class="section-heading"><div><div class="eyebrow">03 / ПРОЕКТЫ</div><h2>От задумки — <span class="gradient-text">к действию.</span></h2></div><p>Каталог инициатив NEXORA. Здесь могут появляться проекты, команды и открытые возможности для участия.</p></div>
-      <div class="project-banner glass"><div><span class="status-pill">ПЛОЩАДКА ОТКРЫТА ДЛЯ ИДЕЙ</span><h3>У каждой большой перемены<br>есть первая заявка.</h3><p>Предложи инициативу, расскажи, какую задачу она решает и кого ты хочешь объединить.</p><a class="button button-primary" href="#join">Предложить проект ↗</a></div><div class="project-graphic"><div class="graphic-ring"></div><div class="graphic-square">N</div><span class="graphic-star">✦</span></div></div>
-      <div class="empty-state"><span>✧</span><b>Каталог будет пополняться</b><small>Здесь появятся одобренные проекты и открытые наборы в команды.</small></div>
-    </section>
+ <section class="wrap section"><div class="heading"><div><label>03 / ТВОРЧЕСКИЕ ИДЕИ</label><h2>Много планов.<br><span class="orange-text">Не все стали реальностью.</span></h2></div><p>Ниже — идеи и направления, которые обсуждались или разрабатывались как концепции. Это не список действующих сервисов.</p></div>
+ <div class="project-list">
+  <article class="project-item"><div class="project-icon">▶</div><div><h3>Youcom Show</h3><p>Идея развлекательных выпусков, испытаний, игр и экспериментов с несколькими участниками, динамичным монтажом и сильным началом.</p><small>Концепция формата; регулярное шоу не запущено.</small></div><em>НЕ ЗАПУЩЕН</em></article>
+  <article class="project-item"><div class="project-icon">◉</div><div><h3>Youcom News</h3><p>Идея медиа-формата о блогерах, интернет-событиях, играх и новостях, рассчитанного на молодую аудиторию.</p><small>Идея обсуждалась; постоянная редакция и выпуск новостей не созданы.</small></div><em>НЕ ЗАПУЩЕН</em></article>
+  <article class="project-item"><div class="project-icon">▣</div><div><h3>Youcom Messenger</h3><p>Концепция собственного мессенджера для Android, в том числе с обсуждением технической реализации и Firebase.</p><small>Концепция и планы; полноценное приложение не выпущено.</small></div><em>НЕ ЗАПУЩЕН</em></article>
+  <article class="project-item"><div class="project-icon">✧</div><div><h3>Youcom AI</h3><p>Идея Telegram-бота с функциями искусственного интеллекта и собственным оформлением.</p><small>Идея; готовый публичный продукт не запущен.</small></div><em>НЕ ЗАПУЩЕН</em></article>
+  <article class="project-item"><div class="project-icon">▤</div><div><h3>Медиа-команда YOUCOM</h3><p>План собрать команду для съёмок, монтажа, идей, организации и развития канала.</p><small>Долгосрочный план; большая постоянная команда пока не сформирована.</small></div><em>НЕ СОБРАНА</em></article>
+  <article class="project-item"><div class="project-icon">♡</div><div><h3>Благотворительный фонд</h3><p>Долгосрочная мечта — в будущем помогать детям, которым не хватает поддержки, и защищать интересы детей, растущих без родителей.</p><small>Личная цель на будущее; фонд не зарегистрирован и не действует.</small></div><em>МЕЧТА</em></article>
+  <article class="project-item"><div class="project-icon">✦</div><div><h3>Большие шоу и эксперименты</h3><p>Идеи масштабных роликов, необычных испытаний, игровых зон, конкурсов и видео, которые хочется пересматривать.</p><small>Часть идей осталась на уровне планов из-за ресурсов и организации.</small></div><em>НЕ РЕАЛИЗОВАНО</em></article>
+  <article class="project-item active"><div class="project-icon">T</div><div><h3>Футболки и мерч</h3><p>Идея фирменных футболок YOUCOM и собственной визуальной символики. Это исключение из списка заброшенных направлений: задумка не считается заброшенной.</p><small>Идея мерча сохраняется; наличие готовой партии или продаж не заявляется.</small></div><em>ИДЕЯ СОХРАНЕНА</em></article>
+ </div></section>
 
-    <section class="section-wrap section" id="collabs">
-      <div class="section-heading"><div><div class="eyebrow">04 / ПАРТНЁРСТВО</div><h2>Сильнее, когда <span class="gradient-text">вместе.</span></h2></div><p>Объединяй каналы, молодёжные объединения, авторские проекты и команды. Коллаборация — это возможность создать что-то совместное.</p></div>
-      <div class="collab-intro glass"><div class="collab-symbol">∞</div><div><h3>Пространство сотрудничества NEXORA</h3><p>Добавь публичную страницу или канал партнёра. В карточке отобразятся название, описание, платформа и ссылка. Если иконка не загрузится автоматически, можно указать ссылку на изображение.</p></div><button class="button button-primary" id="openCollab">Предложить сотрудничество <span>＋</span></button></div>
-      <div class="collab-toolbar"><div><span class="eyebrow">КАТАЛОГ ПАРТНЁРОВ</span><h3>Наши связи</h3></div><div class="filters"><input id="collabSearch" type="search" placeholder="Поиск партнёра..." aria-label="Поиск партнёра"><select id="collabFilter" aria-label="Фильтр по платформе"><option value="all">Все платформы</option><option>Telegram</option><option>YouTube</option><option>VK</option><option>Сайт</option><option>Другое</option></select></div></div>
-      <div class="collab-grid" id="collabGrid">
-        <article class="collab-placeholder"><div class="placeholder-icon">＋</div><b>Здесь может быть ваш проект</b><p>Предложите первую коллаборацию и станьте частью сети.</p><button class="text-button" id="openCollab2">Добавить партнёра ↗</button></article>
-      </div>
-      <p class="micro-note">Публикация партнёров на публичном сайте должна проходить проверку администратора. Не добавляйте личные страницы, домашние адреса или частные контакты.</p>
-    </section>
+ <section class="wrap section"><div class="heading"><div><label>04 / ЧЕСТНЫЙ РАЗБОР</label><h2>Почему многое <span class="orange-text">остановилось.</span></h2></div><p>Это не оправдание и не попытка назвать каждую задумку успешной. Это честный разбор типичных препятствий, которые сопровождали работу над идеями.</p></div>
+ <div class="panel audit"><h3>Причины, ошибки и недоработки</h3><div class="audit-grid">
+  <div><b>01. Слишком много направлений</b><p>Одновременно появлялись новые идеи, и внимание постоянно переключалось между ними.</p></div>
+  <div><b>02. Большой масштаб на старте</b><p>Некоторые задумки сразу планировались как крупные продукты, хотя ресурсов для такого запуска ещё не было.</p></div>
+  <div><b>03. Не хватало бюджета</b><p>Техника, производство, сервисы, реклама и организация требуют денег, которых на старте было мало.</p></div>
+  <div><b>04. Не хватало команды</b><p>Многие задачи приходилось продумывать и пытаться выполнять самостоятельно.</p></div>
+  <div><b>05. Недостаток технического опыта</b><p>Разработка приложений, сайтов и сложных функций требует знаний, которые ещё предстояло получить.</p></div>
+  <div><b>06. Неопределённый план</b><p>Не всегда были расписаны этапы, сроки, ответственные и минимальная версия продукта.</p></div>
+  <div><b>07. Постоянные изменения</b><p>Концепции и дизайн могли меняться уже в процессе, из-за чего часть работы приходилось переделывать.</p></div>
+  <div><b>08. Недостаточная проверка идеи</b><p>Не всегда сначала проверялось, нужен ли проект аудитории и готовы ли люди им пользоваться.</p></div>
+  <div><b>09. Незаконченные функции</b><p>Некоторые задумки оставались красивой оболочкой без работающей системы, базы данных или полноценного процесса.</p></div>
+  <div><b>10. Сложности с организацией</b><p>Для запуска нужны регулярность, распределение задач, контроль качества и последовательность.</p></div>
+  <div><b>11. Учёба и ограниченное время</b><p>Развитие канала и проектов приходилось совмещать с учёбой и повседневными обязанностями.</p></div>
+  <div><b>12. Не хватало тестирования</b><p>Ошибки интерфейса, ссылок, форм и логики могли обнаруживаться слишком поздно.</p></div>
+  <div><b>13. Не было устойчивой модели</b><p>Не для каждой идеи было понятно, как она будет поддерживаться и развиваться после запуска.</p></div>
+  <div><b>14. Сложность регулярного выпуска</b><p>Медиа-формат требует стабильного производства, а не только сильной первой задумки.</p></div>
+  <div><b>15. Не все идеи оставались актуальными</b><p>Со временем некоторые направления переставали совпадать с текущими интересами и приоритетами.</p></div>
+  <div><b>16. Не хватало фокуса на завершении</b><p>Иногда запуск новой задумки начинался раньше, чем предыдущая доходила до законченного результата.</p></div>
+ </div><p class="audit-note">Важно: это собранный самоанализ вероятных и ранее обсуждавшихся трудностей, а не утверждение, что каждая причина одинаково повлияла на каждый проект.</p></div></section>
 
-    <section class="section-wrap section" id="regions">
-      <div class="section-heading"><div><div class="eyebrow">05 / ГЕОГРАФИЯ</div><h2>Связи без <span class="gradient-text">границ.</span></h2></div><p>Региональные инициативы помогают находить единомышленников рядом и развивать проекты на местах.</p></div>
-      <div class="regions-panel glass"><div class="region-map"><div class="map-grid"></div><div class="map-orb orb-1"></div><div class="map-orb orb-2"></div><div class="map-orb orb-3"></div><div class="map-orb orb-4"></div><div class="map-caption">NEXORA / REGIONAL NETWORK</div></div><div class="region-content"><span class="status-pill">РАЗВИТИЕ СЕТИ</span><h3>Начни с<br>своего региона.</h3><p>В перспективе здесь будет каталог региональных представительств, городских команд и локальных инициатив.</p><ul><li>Региональные команды</li><li>Городские инициативы</li><li>Местные партнёрства</li></ul><a href="#join" class="text-link">Предложить региональную инициативу ↗</a></div></div>
-    </section>
+ <section class="wrap section"><div class="heading"><div><label>05 / ЧТО ИЗ ЭТОГО ВЫНЕСТИ</label><h2>Ошибки — тоже <span class="orange-text">часть пути.</span></h2></div><p>Заброшенные проекты не нужно маскировать. Их можно использовать как опыт и основу для более разумных решений.</p></div>
+ <div class="cards three lessons"><article class="panel"><h3>Сначала завершить</h3><p>Лучше довести одну небольшую работающую вещь до результата, чем одновременно держать десять незаконченных.</p></article><article class="panel"><h3>Проверять раньше</h3><p>Показать прототип людям, получить обратную связь и только потом вкладывать силы в масштабирование.</p></article><article class="panel"><h3>Считать ресурсы</h3><p>Заранее понимать, сколько времени, денег, навыков и людей реально потребуется.</p></article></div></section>
 
-    <section class="section-wrap section" id="join">
-      <div class="join-box"><div class="join-copy"><div class="eyebrow">06 / ТВОЙ СЛЕДУЮЩИЙ ШАГ</div><h2>Будущее не ждут.<br><span class="gradient-text">Его создают.</span></h2><p>Расскажи о своей идее или о том, чем хочешь заниматься. Начать можно с небольшого шага.</p><div class="join-points"><span>✦ Предложить проект</span><span>✦ Собрать команду</span><span>✦ Стать партнёром</span></div></div><div class="join-actions"><button class="button button-primary full" id="openProject">Предложить проект ↗</button><button class="button button-light full" id="openCollab3">Предложить сотрудничество ↗</button><p>Участие в инициативах для несовершеннолетних должно быть организовано с учётом требований безопасности и согласия законных представителей, когда оно необходимо.</p></div></div>
-    </section>
-  </main>
+ <section class="wrap section"><div class="heading"><div><label>06 / БОЛЬШИЕ ЦЕЛИ</label><h2>Планы, которые <span class="orange-text">впереди.</span></h2></div><p>Это ориентиры и мечты, а не уже достигнутые результаты.</p></div>
+ <div class="goal-grid"><div class="goal"><b>10K</b><span>подписчиков — ближайшая большая цель канала</span></div><div class="goal"><b>100K</b><span>новый уровень аудитории и узнаваемости</span></div><div class="goal"><b>100M</b><span>долгосрочная амбиция, большая мечта</span></div><div class="goal"><b>TEAM</b><span>собственная команда и крупные производства</span></div></div></section>
 
-  <footer class="footer"><div class="footer-top"><a class="brand" href="#home"><span class="brand-mark">N</span><span>NEXORA<span class="brand-dot">.</span></span></a><p>Одна молодёжь. Один мир. Общая цель.</p><a href="#home" class="back-top">Наверх ↑</a></div><div class="footer-bottom"><span>© 2026 NEXORA. Молодёжная сеть.</span><div><a href="#about">О проекте</a><a href="#collabs">Сотрудничество</a><a href="#privacy">Конфиденциальность</a></div></div><p class="footer-disclaimer">Демонстрационная версия сайта. Отправка форм и публикация заявок пока работают только в этом браузере и не передают данные администрации.</p></footer>
+ <section class="wrap section"><div class="panel mission"><label>07 / МИССИЯ И ВЗГЛЯД ВПЕРЁД</label><h2>Создавать больше,<br><span class="orange-text">чем контент.</span></h2><p>В перспективе YOUCOM может стать площадкой для видео, шоу, экспериментов, совместных инициатив и добрых дел. Одна из важных долгосрочных целей автора — однажды помогать детям, которым нужна поддержка, и создавать возможности, которых им может не хватать.</p><p>Сейчас это направление — мечта и ориентир, а не действующий фонд или обещание конкретной помощи.</p></div></section>
 
-  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
-    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <button class="modal-close" id="closeModal" aria-label="Закрыть">×</button>
-      <div class="eyebrow" id="modalEyebrow">NEXORA / ЗАЯВКА</div><h2 id="modalTitle">Предложить сотрудничество</h2>
-      <p class="modal-lead" id="modalLead">Расскажи о публичном проекте или канале, с которым NEXORA может сотрудничать.</p>
-      <form id="collabForm">
-        <label>Название проекта или канала<input name="name" required maxlength="70" placeholder="Например, Молодёжная лаборатория"></label>
-        <div class="form-row"><label>Платформа<select name="platform"><option>Telegram</option><option>YouTube</option><option>VK</option><option>Сайт</option><option>Другое</option></select></label><label>Направление<select name="category"><option>Медиа</option><option>Образование</option><option>Волонтёрство</option><option>Технологии</option><option>Культура</option><option>Молодёжный проект</option><option>Другое</option></select></label></div>
-        <label>Ссылка на канал или сайт<input name="url" type="url" required placeholder="https://..." ></label>
-        <label>Ссылка на иконку или логотип <span class="optional">(необязательно)</span><input name="icon" type="url" placeholder="https://..."></label>
-        <label>Коротко о сотрудничестве<textarea name="description" rows="3" maxlength="240" placeholder="Чем занимается проект и что вы предлагаете?"></textarea></label>
-        <div class="form-hint">Указывай только публичные ссылки. Не отправляй личные данные, документы, адреса или частные контакты.</div>
-        <button class="button button-primary full" type="submit">Сохранить предложение ↗</button>
-      </form>
-    </section>
-  </div>
-  <div class="toast" id="toast" role="status"></div>
-  <script src="script.js"></script>
-</body>
-</html>
+ <section class="wrap section"><div class="heading"><div><label>08 / YOUCOM × NEXORA</label><h2>Поддержка идей <span class="orange-text">молодёжи.</span></h2></div><p>YOUCOM представлен на сайте как главный медиа-партнёр NEXORA — отдельный творческий проект, поддерживающий развитие молодёжных инициатив.</p></div><div class="panel row"><div class="you-logo small-logo">YOU<span>COM</span></div><div><h3>Медиа-партнёр NEXORA</h3><p>Стороны объединяет интерес к самостоятельным проектам, творчеству, развитию и сотрудничеству. Это описание партнёрской концепции сайта, а не заявление о заключённом коммерческом договоре.</p></div><a class="btn orange" href="https://youtube.com/channel/UCMtB4ZZXb4C446fem7JBsFg" target="_blank" rel="noopener">Канал YouTube ↗</a></div></section>
+ <footer class="you-footer"><div class="you-logo small-logo">YOU<span>COM</span></div><p>История продолжается. Не всё получилось. Не всё было закончено. Но каждая идея стала частью опыта.</p><button class="btn darkghost" id="backNexora2">← Вернуться на NEXORA</button><small>© 2026 YOUCOM · Информация отражает известные на момент подготовки идеи и планы. Статусы могут меняться.</small></footer>
+</main>
+<script src="script.js"></script>
+</body></html>
