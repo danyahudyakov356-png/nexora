@@ -1,67 +1,112 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101827">
-<meta name="description" content="NEXORA — международная молодёжная сеть. Одна молодёжь. Один мир. Общая цель.">
-<title>NEXORA — Одна молодёжь. Один мир. Общая цель.</title>
-<style>
-:root{--navy:#101827;--blue:#35bfff;--ink:#172235;--muted:#64748b;--paper:#f4f7fb;--line:#e3eaf2}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;color:var(--ink);background:var(--paper)}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}.wrap{width:min(1120px,calc(100% - 32px));margin:auto}
-header{position:sticky;top:0;z-index:5;background:#101827f2;color:#fff;border-bottom:1px solid #ffffff18}.nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;letter-spacing:.14em;font-size:20px;color:#fff}.brand b{color:var(--blue)}nav{display:flex;gap:22px;font-size:13px;color:#d4deeb}nav a:hover{color:var(--blue)}.hero{background:radial-gradient(circle at 80% 20%,#35bfff2b,transparent 35%),linear-gradient(130deg,#101827,#153451);color:white;padding:95px 0 90px}.eyebrow,.kicker{color:var(--blue);font-size:12px;font-weight:900;letter-spacing:.14em;text-transform:uppercase}.hero h1{font-size:clamp(42px,7vw,78px);line-height:1;letter-spacing:-.05em;max-width:760px;margin:20px 0}.hero p{color:#c6d5e5;font-size:18px;line-height:1.7;max-width:670px}.btn{display:inline-block;padding:14px 19px;border-radius:11px;font-weight:800;font-size:14px;border:0;cursor:pointer}.primary{background:var(--blue);color:#071525}.secondary{border:1px solid #63758b;color:white;margin-left:8px}.hero-actions{margin-top:28px}section{padding:75px 0}.heading{max-width:730px;margin-bottom:32px}.heading h2{font-size:clamp(30px,4vw,46px);letter-spacing:-.04em;margin:10px 0}.heading p{color:var(--muted);line-height:1.7}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:24px}.card .icon{font-size:25px;color:#0789c5;margin-bottom:12px}.card h3{margin:0 0 9px}.card p{margin:0;color:var(--muted);font-size:14px;line-height:1.65}.dark{background:var(--navy);color:#fff}.dark .heading p{color:#b9c8d8}.directions{display:grid;grid-template-columns:1fr 1fr;gap:14px}.direction{border:1px solid #ffffff25;border-radius:15px;padding:21px;background:#ffffff08}.direction strong{color:var(--blue);margin-right:12px}.direction p{color:#bdcada;margin:7px 0 0;font-size:14px;line-height:1.6}.community{background:#edf4fa}.forms{display:grid;grid-template-columns:1fr 1fr;gap:18px}.form-card{background:white;border:1px solid var(--line);border-radius:18px;padding:25px}.field{display:grid;gap:6px;margin:12px 0}.field label{font-size:12px;font-weight:800;color:#526174}.field input,.field textarea,.field select{width:100%;border:1px solid #d5dfeb;border-radius:9px;padding:12px;background:#fbfdff}.field textarea{min-height:100px;resize:vertical}.form-card button{margin-top:8px}.status{font-size:13px;color:#087eb9;min-height:20px;margin-top:12px}.privacy{background:#fff}.privacy p{max-width:900px;color:var(--muted);line-height:1.75}.notice{font-size:11px;color:#718096;line-height:1.5}.footer{background:#0b1220;color:#aab8ca;padding:28px 0;font-size:12px}.footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-@media(max-width:760px){nav{display:none}.grid{grid-template-columns:1fr}.forms{grid-template-columns:1fr}.directions{grid-template-columns:1fr}.hero{padding:70px 0}.hero p{font-size:16px}.secondary{margin:10px 0 0}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071329">
+  <meta name="description" content="NEXORA — международная молодёжная сеть для идей, проектов и сотрудничества.">
+  <title>NEXORA — Одна молодёжь. Один мир.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#home">NEX<b>O</b>RA</a><nav><a href="#about">О нас</a><a href="#directions">Направления</a><a href="#projects">Проекты</a><a href="#community">Команды</a><a href="#join">Вступить</a><a href="#privacy">Политика</a></nav></div></header>
-<main>
-<section class="hero" id="home"><div class="wrap"><div class="eyebrow">Международная молодёжная сеть</div><h1>Одна молодёжь.<br>Один мир.<br><span style="color:#35bfff">Общая цель.</span></h1><p>NEXORA объединяет молодых людей, которые хотят предлагать идеи, запускать полезные инициативы, развивать лидерские навыки и сотрудничать независимо от города или страны.</p><div class="hero-actions"><a class="btn primary" href="#join">Стать участником ↗</a><a class="btn secondary" href="#about">Узнать о NEXORA</a></div></div></section>
-<section id="about"><div class="wrap"><div class="heading"><div class="kicker">Кто мы</div><h2>Молодёжь, которая действует</h2><p>NEXORA — развивающаяся молодёжная инициатива. Мы создаём пространство для сотрудничества, обмена опытом и реализации проектов. Участие строится на уважении, равенстве возможностей, добровольности и ответственности.</p></div><div class="grid">
-<article class="card"><div class="icon">◎</div><h3>Объединяем</h3><p>Помогаем участникам находить единомышленников и формировать команды для совместной работы.</p></article>
-<article class="card"><div class="icon">↗</div><h3>Создаём</h3><p>Поддерживаем идеи, общественные инициативы, образовательные и творческие проекты.</p></article>
-<article class="card"><div class="icon">✦</div><h3>Развиваем</h3><p>Создаём возможности для лидерства, коммуникации, командной работы и обмена знаниями.</p></article>
-</div></div></section>
-<section class="dark" id="directions"><div class="wrap"><div class="heading"><div class="kicker">Наши направления</div><h2>От идеи — к реальному делу</h2><p>Участники могут выбирать направление и предлагать собственные инициативы.</p></div><div class="directions">
-<div class="direction"><strong>01</strong><b>Молодёжные инициативы</b><p>Разработка и запуск проектов, полезных для местных сообществ.</p></div>
-<div class="direction"><strong>02</strong><b>Международное сотрудничество</b><p>Обмен опытом, совместные активности и контакты между странами.</p></div>
-<div class="direction"><strong>03</strong><b>Образование и развитие</b><p>Обучение, развитие навыков, встречи и обмен знаниями.</p></div>
-<div class="direction"><strong>04</strong><b>Волонтёрство</b><p>Добровольческие инициативы и поддержка общественно значимых дел.</p></div>
-</div></div></section>
-<section id="projects"><div class="wrap"><div class="heading"><div class="kicker">Проекты</div><h2>Твоя идея может стать общей</h2><p>Предложи инициативу, найди команду и вместе с другими участниками продумай план реализации. Все предложения рассматриваются администрацией.</p></div><div class="grid">
-<article class="card"><div class="icon">＋</div><h3>Предложить проект</h3><p>Опиши проблему, идею и пользу, которую проект может принести.</p></article>
-<article class="card"><div class="icon">⌘</div><h3>Собрать команду</h3><p>Предложи направление и пригласи единомышленников к сотрудничеству.</p></article>
-<article class="card"><div class="icon">✓</div><h3>Показать результат</h3><p>Делись ходом работы, итогами и опытом, чтобы вдохновлять других.</p></article>
-</div></div></section>
-<section class="community" id="community"><div class="wrap"><div class="heading"><div class="kicker">Сообщество</div><h2>Команды и инициативы</h2><p>Отправь предложение о создании команды или нового проекта. Отправка формы не означает автоматического одобрения.</p></div><div class="forms">
-<div class="form-card"><h3>Предложить свою команду</h3><form id="teamForm"><div class="field"><label>Название команды</label><input name="Название команды" required maxlength="80"></div><div class="field"><label>Имя инициатора</label><input name="Имя инициатора" required maxlength="80"></div><div class="field"><label>Направление</label><select name="Направление"><option>Проекты</option><option>Волонтёрство</option><option>Медиа</option><option>Образование</option><option>Международное сотрудничество</option><option>Другое</option></select></div><div class="field"><label>Цель и задачи команды</label><textarea name="Описание команды" required maxlength="1200"></textarea></div><div class="field"><label>Контактный email</label><input type="email" name="Email для связи" required maxlength="120"></div><button class="btn primary" type="submit">Отправить предложение ↗</button><div class="status" id="teamStatus" aria-live="polite"></div></form></div>
-<div class="form-card"><h3>Предложить инициативу</h3><form id="ideaForm"><div class="field"><label>Название инициативы</label><input name="Название инициативы" required maxlength="100"></div><div class="field"><label>Твоё имя</label><input name="Имя" required maxlength="80"></div><div class="field"><label>Описание идеи</label><textarea name="Описание идеи" required maxlength="1500"></textarea></div><div class="field"><label>Контактный email</label><input type="email" name="Email для связи" required maxlength="120"></div><button class="btn primary" type="submit">Отправить идею ↗</button><div class="status" id="ideaStatus" aria-live="polite"></div></form></div>
-</div><p class="notice">Планируемая вместимость платформы — до 1 000 участников. Это целевой показатель, а не число уже зарегистрированных участников. Если тебе нет 18 лет, отправляй заявку с ведома родителя или законного представителя. Не указывай домашний адрес, документы, пароли и лишние личные сведения.</p></div></section>
-<section id="join"><div class="wrap"><div class="heading"><div class="kicker">Присоединяйся</div><h2>Стань частью NEXORA</h2><p>Заполни предварительную заявку. Администрация рассмотрит её и свяжется с тобой по электронной почте.</p></div><div class="form-card"><form id="joinForm"><div class="forms">
-<div class="field"><label>Имя</label><input name="Имя" required maxlength="80"></div><div class="field"><label>Страна / город</label><input name="Страна и город" required maxlength="100"></div>
-<div class="field"><label>Возраст</label><input type="number" name="Возраст" min="13" max="100" required></div><div class="field"><label>Email</label><input type="email" name="Email" required maxlength="120"></div>
-<div class="field"><label>Интересующее направление</label><select name="Направление"><option>Молодёжные инициативы</option><option>Международное сотрудничество</option><option>Образование</option><option>Волонтёрство</option><option>Другое</option></select></div><div class="field"><label>Почему хочешь присоединиться?</label><textarea name="Мотивация" maxlength="1200"></textarea></div>
-</div><div class="field"><label><input type="checkbox" required style="width:auto"> Я ознакомился(ась) с политикой конфиденциальности и согласен(на) на использование данных для рассмотрения заявки.</label></div><button class="btn primary" type="submit">Отправить заявку ↗</button><div class="status" id="joinStatus" aria-live="polite"></div><p class="notice">Заявка не означает автоматическое вступление. Для несовершеннолетних участие оформляется с ведома родителя или законного представителя.</p></form></div></div></section>
-<section class="privacy" id="privacy"><div class="wrap"><div class="heading"><div class="kicker">Документы</div><h2>Политика конфиденциальности</h2></div><p><b>1. Какие данные собираются.</b> Формы могут запрашивать имя, страну или город, возраст, адрес электронной почты и сведения об инициативе. Не запрашиваются паспортные данные, домашний адрес или пароли.</p><p><b>2. Для чего используются данные.</b> Только для рассмотрения заявок, связи с заявителями, организации команд и оценки предложенных инициатив.</p><p><b>3. Доступ и передача.</b> Доступ к заявкам предоставляется уполномоченной администрации. Для доставки форм используется внешний сервис FormSubmit, который обрабатывает отправленные сведения согласно собственным условиям и политике конфиденциальности.</p><p><b>4. Хранение и удаление.</b> Не следует хранить данные дольше, чем это необходимо для рассмотрения заявки. Запрос на удаление можно направить на <a href="mailto:Danyahudyakov356@gmail.com">Danyahudyakov356@gmail.com</a>.</p><p><b>5. Несовершеннолетние.</b> Участникам младше 18 лет рекомендуется отправлять заявку с ведома родителя или законного представителя. Не предоставляйте лишние личные сведения.</p><p><b>6. Контакт.</b> По вопросам обработки данных: <a href="mailto:Danyahudyakov356@gmail.com">Danyahudyakov356@gmail.com</a>.</p><p class="notice">Перед полноценным публичным запуском администрация должна проверить соответствие этой политики применимому законодательству, определить юридического оператора данных и сроки хранения заявок.</p></div></section>
-</main>
-<footer class="footer"><div class="wrap"><b class="brand">NEXORA</b><span>© <span id="year"></span> NEXORA · Одна молодёжь. Один мир. Общая цель.</span><a href="#privacy">Политика конфиденциальности</a></div></footer>
-<script>
-document.getElementById('year').textContent=new Date().getFullYear();
-async function sendForm(form,statusId,subject){
- const status=document.getElementById(statusId),button=form.querySelector('button[type="submit"]');
- const data=new FormData(form);data.append('_subject',subject);data.append('_template','table');
- button.disabled=true;status.textContent='Отправляем…';
- try{
-  const response=await fetch('https://formsubmit.co/ajax/Danyahudyakov356@gmail.com',{method:'POST',body:data,headers:{'Accept':'application/json'}});
-  const result=await response.json();
-  if(!response.ok||result.success===false)throw new Error('send failed');
-  status.textContent='Заявка отправлена. При первой отправке FormSubmit может попросить администратора подтвердить адрес почты.';
-  form.reset();
- }catch(error){status.textContent='Не удалось отправить. Проверь подключение к интернету и попробуй позже.';}
- finally{button.disabled=false;}
-}
-document.getElementById('teamForm').addEventListener('submit',e=>{e.preventDefault();sendForm(e.currentTarget,'teamStatus','NEXORA — предложение команды');});
-document.getElementById('ideaForm').addEventListener('submit',e=>{e.preventDefault();sendForm(e.currentTarget,'ideaStatus','NEXORA — новая инициатива');});
-document.getElementById('joinForm').addEventListener('submit',e=>{e.preventDefault();sendForm(e.currentTarget,'joinStatus','NEXORA — заявка участника');});
-</script>
-</body></html>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="NEXORA — главная"><span class="brand-mark">N</span><span>NEXORA<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">☰</button>
+    <nav id="mainNav">
+      <a href="#about">О нас</a><a href="#directions">Направления</a><a href="#projects">Проекты</a>
+      <a href="#collabs">Сотрудничество</a><a href="#regions">Регионы</a><a href="#join" class="nav-cta">Стать частью</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> МОЛОДЁЖНАЯ СЕТЬ НОВОГО ПОКОЛЕНИЯ</div>
+        <h1>Идеи становятся<br><span class="gradient-text">движением.</span></h1>
+        <p class="hero-lead">NEXORA объединяет молодых людей, команды и инициативы, чтобы создавать проекты, находить единомышленников и менять окружающий мир.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#join">Присоединиться <span>↗</span></a><a class="button button-ghost" href="#about">Узнать о NEXORA</a></div>
+        <div class="hero-note"><span class="note-line"></span> Одна молодёжь. Один мир. Общая цель.</div>
+      </div>
+      <div class="hero-art" aria-label="Абстрактная графика NEXORA">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+        <div class="core"><span>N</span><small>NEXORA NETWORK</small></div>
+        <div class="float-card float-card-top"><span class="mini-icon">✦</span><div><b>Идеи</b><small>Начинаются здесь</small></div></div>
+        <div class="float-card float-card-bottom"><span class="mini-icon">◎</span><div><b>Единство</b><small>Сильнее вместе</small></div></div>
+        <div class="spark spark-one">✧</div><div class="spark spark-two">✦</div>
+      </div>
+    </section>
+
+    <section class="ticker"><div>ИДЕИ <i>✦</i> СОТРУДНИЧЕСТВО <i>✦</i> ЛИДЕРСТВО <i>✦</i> ДЕЙСТВИЕ <i>✦</i> БУДУЩЕЕ <i>✦</i> ИДЕИ <i>✦</i> СОТРУДНИЧЕСТВО <i>✦</i></div></section>
+
+    <section class="section-wrap section" id="about">
+      <div class="section-heading"><div><div class="eyebrow">01 / КТО МЫ</div><h2>Больше, чем <span class="gradient-text">сообщество.</span></h2></div><p>NEXORA — пространство, где молодёжные идеи получают поддержку, структуру и возможность вырасти в реальные инициативы.</p></div>
+      <div class="about-grid">
+        <article class="about-main glass"><div class="big-number">N<span>×</span></div><h3>Мы соединяем тех,<br>кто хочет создавать.</h3><p>Мы верим, что возраст не должен мешать человеку предлагать идеи, брать ответственность и работать в команде. Здесь важны уважение, открытость и желание действовать.</p><div class="tag-row"><span>Открытость</span><span>Равенство</span><span>Единство</span></div></article>
+        <article class="value-card glass"><div class="value-icon">◈</div><h3>Свобода</h3><p>Возможность предлагать идеи и выбирать свой путь.</p></article>
+        <article class="value-card glass"><div class="value-icon">◎</div><h3>Равенство</h3><p>Каждый голос заслуживает уважения и внимания.</p></article>
+        <article class="value-card glass"><div class="value-icon">✦</div><h3>Единство</h3><p>Разные люди могут работать ради общей цели.</p></article>
+      </div>
+    </section>
+
+    <section class="section-wrap section" id="directions">
+      <div class="section-heading"><div><div class="eyebrow">02 / НАПРАВЛЕНИЯ</div><h2>Выбери, где <span class="gradient-text">создавать.</span></h2></div><p>У NEXORA нет единственного правильного пути. Можно развивать собственную инициативу или присоединиться к уже существующей.</p></div>
+      <div class="direction-grid">
+        <article class="direction-card"><span class="card-index">01</span><div class="direction-symbol">⌘</div><h3>Проектная деятельность</h3><p>От первой идеи до плана, команды и результата.</p><a href="#projects">Смотреть проекты ↗</a></article>
+        <article class="direction-card"><span class="card-index">02</span><div class="direction-symbol">◉</div><h3>Медиа и коммуникации</h3><p>Новости, публикации, информационные и творческие форматы.</p><a href="#collabs">Найти партнёров ↗</a></article>
+        <article class="direction-card"><span class="card-index">03</span><div class="direction-symbol">⌬</div><h3>Команды и лидерство</h3><p>Создание команд, распределение ролей и совместная работа.</p><a href="#join">Создать команду ↗</a></article>
+        <article class="direction-card"><span class="card-index">04</span><div class="direction-symbol">✧</div><h3>Международное общение</h3><p>Обмен опытом, культурные инициативы и сотрудничество.</p><a href="#collabs">Сотрудничать ↗</a></article>
+      </div>
+    </section>
+
+    <section class="section-wrap section" id="projects">
+      <div class="section-heading"><div><div class="eyebrow">03 / ПРОЕКТЫ</div><h2>От задумки — <span class="gradient-text">к действию.</span></h2></div><p>Каталог инициатив NEXORA. Здесь могут появляться проекты, команды и открытые возможности для участия.</p></div>
+      <div class="project-banner glass"><div><span class="status-pill">ПЛОЩАДКА ОТКРЫТА ДЛЯ ИДЕЙ</span><h3>У каждой большой перемены<br>есть первая заявка.</h3><p>Предложи инициативу, расскажи, какую задачу она решает и кого ты хочешь объединить.</p><a class="button button-primary" href="#join">Предложить проект ↗</a></div><div class="project-graphic"><div class="graphic-ring"></div><div class="graphic-square">N</div><span class="graphic-star">✦</span></div></div>
+      <div class="empty-state"><span>✧</span><b>Каталог будет пополняться</b><small>Здесь появятся одобренные проекты и открытые наборы в команды.</small></div>
+    </section>
+
+    <section class="section-wrap section" id="collabs">
+      <div class="section-heading"><div><div class="eyebrow">04 / ПАРТНЁРСТВО</div><h2>Сильнее, когда <span class="gradient-text">вместе.</span></h2></div><p>Объединяй каналы, молодёжные объединения, авторские проекты и команды. Коллаборация — это возможность создать что-то совместное.</p></div>
+      <div class="collab-intro glass"><div class="collab-symbol">∞</div><div><h3>Пространство сотрудничества NEXORA</h3><p>Добавь публичную страницу или канал партнёра. В карточке отобразятся название, описание, платформа и ссылка. Если иконка не загрузится автоматически, можно указать ссылку на изображение.</p></div><button class="button button-primary" id="openCollab">Предложить сотрудничество <span>＋</span></button></div>
+      <div class="collab-toolbar"><div><span class="eyebrow">КАТАЛОГ ПАРТНЁРОВ</span><h3>Наши связи</h3></div><div class="filters"><input id="collabSearch" type="search" placeholder="Поиск партнёра..." aria-label="Поиск партнёра"><select id="collabFilter" aria-label="Фильтр по платформе"><option value="all">Все платформы</option><option>Telegram</option><option>YouTube</option><option>VK</option><option>Сайт</option><option>Другое</option></select></div></div>
+      <div class="collab-grid" id="collabGrid">
+        <article class="collab-placeholder"><div class="placeholder-icon">＋</div><b>Здесь может быть ваш проект</b><p>Предложите первую коллаборацию и станьте частью сети.</p><button class="text-button" id="openCollab2">Добавить партнёра ↗</button></article>
+      </div>
+      <p class="micro-note">Публикация партнёров на публичном сайте должна проходить проверку администратора. Не добавляйте личные страницы, домашние адреса или частные контакты.</p>
+    </section>
+
+    <section class="section-wrap section" id="regions">
+      <div class="section-heading"><div><div class="eyebrow">05 / ГЕОГРАФИЯ</div><h2>Связи без <span class="gradient-text">границ.</span></h2></div><p>Региональные инициативы помогают находить единомышленников рядом и развивать проекты на местах.</p></div>
+      <div class="regions-panel glass"><div class="region-map"><div class="map-grid"></div><div class="map-orb orb-1"></div><div class="map-orb orb-2"></div><div class="map-orb orb-3"></div><div class="map-orb orb-4"></div><div class="map-caption">NEXORA / REGIONAL NETWORK</div></div><div class="region-content"><span class="status-pill">РАЗВИТИЕ СЕТИ</span><h3>Начни с<br>своего региона.</h3><p>В перспективе здесь будет каталог региональных представительств, городских команд и локальных инициатив.</p><ul><li>Региональные команды</li><li>Городские инициативы</li><li>Местные партнёрства</li></ul><a href="#join" class="text-link">Предложить региональную инициативу ↗</a></div></div>
+    </section>
+
+    <section class="section-wrap section" id="join">
+      <div class="join-box"><div class="join-copy"><div class="eyebrow">06 / ТВОЙ СЛЕДУЮЩИЙ ШАГ</div><h2>Будущее не ждут.<br><span class="gradient-text">Его создают.</span></h2><p>Расскажи о своей идее или о том, чем хочешь заниматься. Начать можно с небольшого шага.</p><div class="join-points"><span>✦ Предложить проект</span><span>✦ Собрать команду</span><span>✦ Стать партнёром</span></div></div><div class="join-actions"><button class="button button-primary full" id="openProject">Предложить проект ↗</button><button class="button button-light full" id="openCollab3">Предложить сотрудничество ↗</button><p>Участие в инициативах для несовершеннолетних должно быть организовано с учётом требований безопасности и согласия законных представителей, когда оно необходимо.</p></div></div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="footer-top"><a class="brand" href="#home"><span class="brand-mark">N</span><span>NEXORA<span class="brand-dot">.</span></span></a><p>Одна молодёжь. Один мир. Общая цель.</p><a href="#home" class="back-top">Наверх ↑</a></div><div class="footer-bottom"><span>© 2026 NEXORA. Молодёжная сеть.</span><div><a href="#about">О проекте</a><a href="#collabs">Сотрудничество</a><a href="#privacy">Конфиденциальность</a></div></div><p class="footer-disclaimer">Демонстрационная версия сайта. Отправка форм и публикация заявок пока работают только в этом браузере и не передают данные администрации.</p></footer>
+
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Закрыть">×</button>
+      <div class="eyebrow" id="modalEyebrow">NEXORA / ЗАЯВКА</div><h2 id="modalTitle">Предложить сотрудничество</h2>
+      <p class="modal-lead" id="modalLead">Расскажи о публичном проекте или канале, с которым NEXORA может сотрудничать.</p>
+      <form id="collabForm">
+        <label>Название проекта или канала<input name="name" required maxlength="70" placeholder="Например, Молодёжная лаборатория"></label>
+        <div class="form-row"><label>Платформа<select name="platform"><option>Telegram</option><option>YouTube</option><option>VK</option><option>Сайт</option><option>Другое</option></select></label><label>Направление<select name="category"><option>Медиа</option><option>Образование</option><option>Волонтёрство</option><option>Технологии</option><option>Культура</option><option>Молодёжный проект</option><option>Другое</option></select></label></div>
+        <label>Ссылка на канал или сайт<input name="url" type="url" required placeholder="https://..." ></label>
+        <label>Ссылка на иконку или логотип <span class="optional">(необязательно)</span><input name="icon" type="url" placeholder="https://..."></label>
+        <label>Коротко о сотрудничестве<textarea name="description" rows="3" maxlength="240" placeholder="Чем занимается проект и что вы предлагаете?"></textarea></label>
+        <div class="form-hint">Указывай только публичные ссылки. Не отправляй личные данные, документы, адреса или частные контакты.</div>
+        <button class="button button-primary full" type="submit">Сохранить предложение ↗</button>
+      </form>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
