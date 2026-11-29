@@ -1,68 +1,65 @@
 <!doctype html>
 <html lang="ru">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#11100f">
-<meta name="description" content="YOUCOM STORE — каталог товаров и оформление заказов">
-<title>YOUCOM STORE — магазин</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111114">
+<title>История моя — Youcom</title>
+<style>
+:root{--bg:#101014;--panel:#19191f;--panel2:#202027;--text:#f4f2ee;--muted:#aaa7a1;--orange:#ff762b;--line:#34343d;--red:#ef4545}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#302016 0,transparent 35%),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+button{font:inherit;cursor:pointer}.top{position:sticky;top:0;z-index:5;background:#101014eF;backdrop-filter:blur(14px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:12px clamp(16px,4vw,48px)}
+.brand{font-weight:900;letter-spacing:.08em}.brand b{color:var(--orange)}.top small{color:var(--muted)}
+.layout{max-width:1180px;margin:auto;padding:36px 20px 70px;display:grid;grid-template-columns:280px 1fr;gap:26px}
+.side,.reader{background:#17171d;border:1px solid var(--line);border-radius:22px;box-shadow:0 20px 60px #0004}
+.side{padding:22px;height:max-content;position:sticky;top:78px}.side h3{margin:0 0 14px;font-size:13px;color:var(--muted);letter-spacing:.13em;text-transform:uppercase}
+.nav{display:grid;gap:7px}.nav button{border:1px solid transparent;text-align:left;background:transparent;color:#d4d1cb;padding:10px 12px;border-radius:12px;transition:.2s}
+.nav button:hover{background:#25252d;transform:translateX(3px)}.nav button.active{background:#382419;border-color:#75401f;color:#fff}.nav .special{margin-top:12px;background:#351b1d;border-color:#6e2d32;color:#ffb6b6;font-weight:800}
+.reader{min-height:680px;padding:clamp(22px,5vw,54px);position:relative;overflow:hidden}.eyebrow{color:var(--orange);font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+h1{font-size:clamp(34px,6vw,64px);line-height:1.04;letter-spacing:-.04em;margin:12px 0 20px}h2{font-size:clamp(25px,4vw,36px);line-height:1.15;margin:12px 0 22px}
+.lead{font-size:19px;color:#d7d2ca;max-width:720px}.rule{height:3px;width:72px;background:var(--orange);border-radius:4px;margin:26px 0}
+.content{color:#d8d5cf;font-size:17px;max-width:760px}.content p{margin:0 0 18px}.content strong{color:#fff}.note{padding:16px 18px;border:1px solid #55402e;background:#241d18;border-radius:14px;color:#cfc4b7;margin-top:24px}
+.hero{min-height:390px;display:flex;flex-direction:column;justify-content:center}.hero .big{font-size:clamp(52px,10vw,110px);font-weight:1000;line-height:.9;letter-spacing:-.07em}.hero .big span{color:var(--orange)}.hero p{max-width:570px;color:#c8c3bb;font-size:18px}
+.progress{height:4px;background:#303038}.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--orange),#ffc05b);transition:width .25s}
+.controls{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:42px;padding-top:20px;border-top:1px solid var(--line)}.controls button,.print{border:1px solid var(--line);background:#25252d;color:white;padding:11px 16px;border-radius:12px}.controls button:hover,.print:hover{border-color:var(--orange)}.controls button:disabled{opacity:.35;cursor:not-allowed}
+.special-page{background:radial-gradient(ellipse at 90% 10%,#5a171d 0,transparent 42%),#171316;border-color:#6d3035}.special-page .eyebrow{color:#ff6969}.special-page .rule{background:var(--red)}.special-page .note{background:#2b191c;border-color:#71343a}
+.footer{max-width:1180px;margin:-42px auto 40px;padding:0 20px;color:#777;font-size:13px;text-align:center}
+@media(max-width:820px){.layout{grid-template-columns:1fr;padding-top:18px}.side{position:static;padding:14px}.side h3{margin:2px 0 10px}.nav{grid-template-columns:repeat(2,minmax(0,1fr))}.nav button{font-size:13px;padding:9px}.reader{min-height:600px}.hero{min-height:340px}.top small{display:none}}
+@media(max-width:430px){.nav{grid-template-columns:1fr 1fr}.reader{padding:23px 19px}.content{font-size:16px}.controls button{padding:9px 11px}}
+</style>
 </head>
 <body>
-<div class="glow"></div>
-<header class="header">
-  <a class="logo" href="#"><span class="tiger">Y</span><span>YOUCOM<span class="orange"> STORE</span></span></a>
-  <nav><a href="#catalog">Каталог</a><a href="#delivery">Доставка</a><a href="#track">Мой заказ</a></nav>
-  <div class="head-actions"><button class="icon-btn favorite-head" id="favoritesOpen">♡ Избранное <b id="favoriteCount">0</b></button><button class="icon-btn" id="cartOpen">Корзина <b id="cartCount">0</b></button><button class="admin-link" id="adminOpen">Администратор ↗</button></div>
-</header>
-<main>
-<section class="hero wrap">
- <div class="hero-copy"><div class="eyebrow"><i></i> ОФИЦИАЛЬНЫЙ МАГАЗИН YOUCOM</div>
- <h1>Выбирай своё.<br><span>Покупай легко.</span></h1>
- <p>Товары, идеи и фирменные вещи YOUCOM — в одном месте. Выбери товар, оформи заказ и следи за его статусом.</p>
- <div class="hero-buttons"><a class="btn primary" href="#catalog">Перейти в каталог <b>↗</b></a><a class="btn ghost" href="#delivery">Как работает доставка</a></div>
- <div class="hero-note"><span class="pulse"></span> Заказы принимаются онлайн</div></div>
- <div class="hero-art"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="box-art"><span>YOU</span><b>COM</b><small>STORE / 2026</small></div><div class="sticker">NEW<br>DROP</div></div>
-</section>
-<div class="ticker">YOUCOM STORE　✦　ВЫБИРАЙ　✦　ЗАКАЗЫВАЙ　✦　ПОЛУЧАЙ　✦　YOUCOM STORE　✦</div>
-<section class="section wrap" id="catalog">
- <div class="section-head"><div><label>01 / КАТАЛОГ</label><h2>Выбирай <span>своё.</span></h2></div><div class="catalog-tools"><input id="searchInput" type="search" placeholder="Найти товар…"><select id="sortSelect"><option value="default">Сначала рекомендуемые</option><option value="cheap">Сначала дешевле</option><option value="expensive">Сначала дороже</option></select></div></div>
- <div class="category-row" id="categoryRow"><button class="chip active" data-category="Все">Все товары</button><button class="chip" data-category="Одежда">Одежда</button><button class="chip" data-category="Аксессуары">Аксессуары</button><button class="chip" data-category="Другое">Другое</button></div>
- <div class="products" id="products"></div>
- <div class="empty hidden" id="emptyProducts">Пока товаров нет. Администратор сможет добавить их через панель управления.</div>
- <div class="favorites-drawer hidden" id="favoritesDrawer"><div class="favorites-heading"><div><label>ВАШ СПИСОК</label><h3>Избранное <span>♥</span></h3></div><button class="close-favorites" id="favoritesClose">Закрыть ×</button></div><div class="products" id="favoriteProducts"></div><div class="empty hidden" id="emptyFavorites">Здесь пока пусто. Нажми на сердечко у понравившегося товара.</div></div>
-</section>
-<section class="section wrap delivery" id="delivery">
- <div><label>02 / ДОСТАВКА И ОПЛАТА</label><h2>Заказ — без<br><span>лишних шагов.</span></h2><p>При оформлении укажи номер телефона, город и удобный пункт выдачи Ozon. После отправки заказ появится в панели магазина.</p></div>
- <div class="delivery-steps"><article><b>01</b><div><h3>Выбери товар</h3><p>Добавь понравившиеся товары в корзину.</p></div></article><article><b>02</b><div><h3>Укажи данные</h3><p>Телефон, город и ближайший пункт Ozon.</p></div></article><article><b>03</b><div><h3>Дождись подтверждения</h3><p>Магазин свяжется с тобой для согласования оплаты и доставки.</p></div></article></div>
- <p class="notice">Важно: этот сайт пока не подключён к платёжной системе и официальной системе доставки Ozon. Не вводи данные банковской карты. Способ оплаты и возможность доставки согласовываются отдельно.</p>
-</section>
-<section class="section wrap track" id="track">
- <div class="section-head"><div><label>03 / ОТСЛЕЖИВАНИЕ</label><h2>Где мой <span>заказ?</span></h2></div></div>
- <div class="track-box"><p>Введи номер заказа, который показали после оформления.</p><div class="track-form"><input id="trackId" placeholder="Например, YC-123456"><button class="btn primary" id="trackBtn">Найти заказ</button></div><div id="trackResult"></div></div>
+<header class="top"><div class="brand">YOUCOM <b>—</b> МОЯ ИСТОРИЯ</div><small>Личная история. Без выдумок.</small></header>
+<div class="progress"><span id="bar"></span></div>
+<main class="layout">
+<aside class="side"><h3>Содержание</h3><nav class="nav" id="nav"></nav></aside>
+<section class="reader" id="reader" aria-live="polite">
+<div id="page"></div>
+<div class="controls"><button id="prev">← Назад</button><span id="counter" style="color:#aaa;font-size:13px"></span><button id="next">Дальше →</button></div>
 </section>
 </main>
-<footer><div class="logo"><span class="tiger">Y</span><span>YOUCOM<span class="orange"> STORE</span></span></div><p>Магазин проекта YOUCOM. © 2026</p><button id="footerAdmin">Панель администратора</button></footer>
-
-<div class="overlay hidden" id="cartModal"><div class="modal"><button class="close" data-close="cartModal">×</button><label>ВАШ ВЫБОР</label><h2>Корзина</h2><div id="cartItems"></div><div class="cart-total"><span>Итого</span><b id="cartTotal">0 ₽</b></div><button class="btn primary full" id="checkoutStart">Оформить заказ</button></div></div>
-<div class="overlay hidden" id="checkoutModal"><div class="modal"><button class="close" data-close="checkoutModal">×</button><label>ПОСЛЕДНИЙ ШАГ</label><h2>Оформление заказа</h2><form id="checkoutForm" class="form">
- <label>Имя и фамилия<input required name="name" maxlength="80" placeholder="Как к вам обращаться"></label>
- <label>Номер телефона<input required name="phone" type="tel" maxlength="24" placeholder="+7 900 000-00-00"></label>
- <label>Город<input required name="city" maxlength="80" placeholder="Ваш город"></label>
- <label>Ближайший пункт выдачи Ozon<input required name="pickup" maxlength="180" placeholder="Адрес или название пункта"></label>
- <label>Комментарий <small>(необязательно)</small><textarea name="comment" maxlength="400" placeholder="Дополнительная информация"></textarea></label>
- <p class="notice">Отправляя заказ, ты соглашаешься передать магазину указанные контактные данные для обработки заказа. Не указывай данные карты или пароли.</p>
- <button class="btn primary full" type="submit">Отправить заказ</button></form></div></div>
-<div class="overlay hidden" id="successModal"><div class="modal success"><button class="close" data-close="successModal">×</button><div class="success-mark">✓</div><h2>Заказ создан!</h2><p>Сохрани номер заказа для отслеживания.</p><strong id="successOrderId"></strong><button class="btn primary full" id="successDone">Понятно</button></div></div>
-
-<div class="overlay hidden" id="adminLogin"><div class="modal"><button class="close" data-close="adminLogin">×</button><label>ЗАКРЫТЫЙ РАЗДЕЛ</label><h2>Вход администратора</h2><p class="muted">При первом запуске задай новый пароль. Не используй пароль, который уже отправлял в переписке.</p><form id="adminLoginForm" class="form"><label id="passwordLabel">Новый пароль<input type="password" id="adminPassword" minlength="10" required autocomplete="new-password" placeholder="Не менее 10 символов"></label><label id="passwordConfirmLabel">Повтори пароль<input type="password" id="adminPasswordConfirm" minlength="10" required autocomplete="new-password" placeholder="Повтори пароль"></label><button class="btn primary full" id="loginSubmit" type="submit">Создать пароль и войти</button></form><p class="notice warning">Демо-режим: пароль и данные хранятся только в этом браузере. Это не защищает магазин от доступа через интернет.</p></div></div>
-
-<div class="overlay hidden" id="adminPanel"><div class="modal admin-modal"><button class="close" data-close="adminPanel">×</button><div class="admin-title"><div><label>УПРАВЛЕНИЕ МАГАЗИНОМ</label><h2>Админ-панель</h2></div><button class="btn ghost" id="adminLogout">Выйти</button></div>
- <div class="admin-tabs"><button class="tab active" data-tab="ordersTab">Заказы <b id="ordersBadge">0</b></button><button class="tab" data-tab="productsTab">Товары</button></div>
- <section id="ordersTab" class="tab-content"><div id="adminOrders"></div></section>
- <section id="productsTab" class="tab-content hidden"><form id="productForm" class="form product-form"><h3>Добавить товар</h3><label>Название<input name="title" required maxlength="90"></label><label>Категория<select name="category"><option>Одежда</option><option>Аксессуары</option><option>Другое</option></select></label><label>Цена, ₽<input name="price" type="number" min="1" max="1000000" required></label><label>Описание<textarea name="description" maxlength="400"></textarea></label><label>Ссылка на изображение (необязательно)<input name="image" type="url" placeholder="https://..."></label><button class="btn primary" type="submit">Опубликовать товар</button></form><div id="adminProducts"></div></section>
- <p class="notice warning">Заказы и товары в этой версии сохраняются локально в браузере. Другие покупатели с других устройств не смогут передать сюда заказы, пока не подключена общая серверная база.</p>
-</div></div>
-<script src="script.js"></script>
+<div class="footer">YOUCOM · «История моя» · Эта история продолжается.</div>
+<script>
+const chapters=[
+{title:"Однажды я жил с мамой",tag:"Начало",lead:"У каждой истории есть начало. Моё — не идеальная сказка, а настоящая жизнь.",body:`<p>Однажды я жил с мамой. Это первая точка моей истории — с неё начинается рассказ о том, каким был мой путь.</p><p>Я не хочу придумывать красивые сцены или заполнять пробелы вымышленными событиями. В этой истории важны реальные воспоминания, люди и моменты, которые действительно повлияли на меня.</p><p>Не всё из прошлого легко пересказывать. Но именно из разных периодов, решений и встреч складывается моя жизнь.</p>`},
+{title:"Ранние годы",tag:"Детство",lead:"Детство — это не только даты. Это первые впечатления, привычки и воспоминания.",body:`<p>В этой главе собраны мои ранние воспоминания. Некоторые детали ещё предстоит восстановить: места, события, слова и маленькие моменты, которые со временем могут вспоминаться всё яснее.</p><p>Я оставляю здесь место для настоящих историй, а не для догадок.</p>`},
+{title:"Период перемен",tag:"Новый этап",lead:"Иногда жизнь меняется так, что привычный мир становится совсем другим.",body:`<p>В моей жизни был непростой период, после которого многое стало иначе. Это часть моей истории, и я не собираюсь делать вид, будто всё было легко.</p><p>Подробности этой главы будут дополняться только тем, что я сам смогу точно вспомнить и подтвердить.</p>`},
+{title:"Кондрово",tag:"Детский дом",lead:"Есть места, которые остаются в памяти не только адресом, но и целым периодом жизни.",body:`<p>Одним из таких мест для меня стало Кондрово, где я жил в детском доме. Этот период — важная часть моего пути.</p><p>Там были свои дни, люди, переживания и дружба. Я не хочу сводить всё к одному описанию: у каждого воспоминания есть собственное значение.</p>`},
+{title:"Люди рядом",tag:"Встречи",lead:"В жизни многое решают люди, которых мы встречаем.",body:`<p>На моём пути были люди, которые поддерживали меня и оставили след в памяти. Не все истории можно уместить в одну главу, и не обо всём хочется говорить одинаково подробно.</p><p>Эта глава — место для воспоминаний о важных встречах и о том, чему они меня научили.</p>`},
+{title:"Бабушка Марина",tag:"Близкие",lead:"Поддержка иногда проявляется не громкими словами, а конкретными поступками.",body:`<p>Бабушка Марина — важный человек в моей жизни. Она поддерживала меня, в том числе в непростые моменты, и я это ценю.</p><p>Со временем я всё лучше понимаю, как важно замечать заботу близких и самому помогать, когда это действительно нужно.</p>`},
+{title:"Новая семья",tag:"Изменения",lead:"В двенадцать лет моя жизнь перешла в новый этап.",body:`<p>В 12 лет я попал в новую семью. Это было большое изменение, к которому невозможно относиться как к обычному событию.</p><p>Отношения, привыкание и ощущение дома — сложные вещи. Я рассказываю об этом честно, не пытаясь представить всё проще или идеальнее, чем было.</p>`},
+{title:"Дружба и воспоминания",tag:"Рома",lead:"Некоторые люди остаются частью нашей истории даже спустя время.",body:`<p>В детстве у меня был близкий друг Рома Бабаев. Мы почти ровесники, вместе играли, собирали LEGO и делились идеями.</p><p>У нас были общие мечты и разговоры о будущем, в том числе о блогинге. Эта дружба заслуживает отдельного рассказа — поэтому для неё есть самостоятельный раздел «Бабайск».</p>`},
+{title:"Первые идеи",tag:"Творчество",lead:"Желание что-то создавать постепенно стало важной частью моей жизни.",body:`<p>Мне всегда хотелось придумывать свои проекты и пробовать новое. Не каждая задумка превращалась в результат, но каждая попытка давала опыт.</p><p>В этой главе будут собраны реальные идеи, первые эксперименты и выводы, которые я сделал по дороге.</p>`},
+{title:"Появление Youcom",tag:"YouTube",lead:"Youcom стал для меня не просто названием канала, а большим творческим направлением.",body:`<p>Я начал развивать Youcom и постепенно понял, что хочу делать не случайные публикации, а проекты, которые интересно смотреть и пересматривать.</p><p>Мне близки большие эксперименты, необычные испытания и видео с сильной идеей. Я хочу выстроить собственный стиль, а не просто повторять за другими авторами.</p><p>Мой ориентир — расти, учиться на ошибках и продолжать создавать.</p>`},
+{title:"Ошибки и планы",tag:"Движение",lead:"Не всё получилось. И это тоже часть пути.",body:`<p>Были идеи, которые я не довёл до конца, решения, которые пришлось пересматривать, и проекты, в которых не хватило опыта или ресурсов.</p><p>Я не хочу скрывать ошибки или выдавать незавершённые планы за достижения. Гораздо важнее понять, что пошло не так, и использовать этот опыт дальше.</p>`},
+{title:"Что дальше",tag:"Будущее",lead:"Эта история ещё не закончена.",body:`<p>У меня большие цели для Youcom и для собственной жизни. Я хочу развиваться, создавать сильные проекты, собрать команду и однажды помогать детям, которым нужна поддержка.</p><p>Я не знаю заранее, каким будет каждый следующий шаг. Но знаю, что быстрый результат не появляется сам по себе: нужно работать, пробовать и не бросать после первой неудачи.</p><p><strong>Это не финал. Это продолжение.</strong></p>`}
+];
+const babaysk={title:"Бабайск",tag:"Отдельная история",lead:"История о Роме — отдельно от основной хронологии моей жизни.",body:`<p>«Бабайск» — отдельная часть этой истории, посвящённая моему другу Роме Бабаеву и его команде.</p><p>Мы знакомы с детства. Мы почти ровесники, вместе играли, собирали LEGO и делились идеями. Когда-то мы представляли, что будем заниматься блогингом и создавать что-то своё.</p><p>У Ромы есть команда «Бабайск» и собственный канал. Он болеет за «Спартак». Для меня этот раздел — возможность сохранить историю нашей дружбы и воспоминания о том времени.</p><div class="note">Здесь будут появляться только подтверждённые воспоминания: без придуманных диалогов, сцен и событий.</div>`};
+let current=0;const pages=[...chapters,babaysk];
+const nav=document.getElementById('nav'),page=document.getElementById('page'),reader=document.getElementById('reader');
+pages.forEach((c,i)=>{const b=document.createElement('button');b.textContent=(i===12?'✦ ':'')+c.title;b.onclick=()=>show(i);if(i===12)b.className='special';nav.appendChild(b)});
+function show(i){current=Math.max(0,Math.min(pages.length-1,i));const c=pages[current];page.innerHTML=`<div class="eyebrow">${c.tag}</div><h2>${c.title}</h2><p class="lead">${c.lead}</p><div class="rule"></div><div class="content">${c.body}</div>`;reader.classList.toggle('special-page',current===12);document.querySelectorAll('.nav button').forEach((b,n)=>b.classList.toggle('active',n===current));document.getElementById('counter').textContent=`${current+1} / ${pages.length}`;document.getElementById('prev').disabled=current===0;document.getElementById('next').disabled=current===pages.length-1;document.getElementById('bar').style.width=((current+1)/pages.length*100)+'%';localStorage.setItem('youcom-story-page',current);window.scrollTo({top:0,behavior:'smooth'})}
+document.getElementById('prev').onclick=()=>show(current-1);document.getElementById('next').onclick=()=>show(current+1);
+show(Math.min(+(localStorage.getItem('youcom-story-page')||0),pages.length-1));
+</script>
 </body></html>
